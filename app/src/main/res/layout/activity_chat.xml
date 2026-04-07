@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/eink_bg">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="6dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="← Back"
+            android:textSize="13sp"
+            android:textColor="@color/eink_fg"
+            android:backgroundTint="@color/eink_highlight"
+            android:minWidth="64dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Ask your notes"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/eink_fg"
+            android:gravity="center"
+            android:paddingHorizontal="8dp" />
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Clear"
+            android:textSize="13sp"
+            android:textColor="@color/eink_fg"
+            android:backgroundTint="@color/eink_highlight"
+            android:minWidth="64dp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/eink_fg" />
+
+    <!-- Chat history -->
+    <ScrollView
+        android:id="@+id/chatScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <TextView
+            android:id="@+id/chatHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="@color/eink_fg"
+            android:lineSpacingMultiplier="1.3"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="12dp" />
+    </ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/eink_divider" />
+
+    <!-- Input -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center_vertical">
+
+        <EditText
+            android:id="@+id/chatInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Ask about your notes..."
+            android:textSize="15sp"
+            android:textColor="@color/eink_fg"
+            android:textColorHint="@color/eink_secondary"
+            android:background="@color/eink_bg"
+            android:padding="10dp"
+            android:inputType="text"
+            android:imeOptions="actionSend"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/btnSend"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="Ask"
+            android:textSize="14sp"
+            android:textColor="@color/eink_bg"
+            android:backgroundTint="@color/eink_fg"
+            android:layout_marginStart="8dp"
+            android:minWidth="64dp" />
+    </LinearLayout>
+
+</LinearLayout>

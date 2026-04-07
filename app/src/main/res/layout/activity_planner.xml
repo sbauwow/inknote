@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/eink_bg">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="6dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="← Back"
+            android:textSize="13sp"
+            android:textColor="@color/eink_fg"
+            android:backgroundTint="@color/eink_highlight"
+            android:minWidth="64dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Planner"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/eink_fg"
+            android:gravity="center" />
+
+        <View android:layout_width="64dp" android:layout_height="0dp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/eink_fg" />
+
+    <!-- Quick actions -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="6dp">
+
+        <Button
+            android:id="@+id/btnDailyPlan"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:text="Plan"
+            android:textSize="12sp"
+            android:textColor="@color/eink_bg"
+            android:backgroundTint="@color/eink_fg"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnJournal"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:text="Journal"
+            android:textSize="12sp"
+            android:textColor="@color/eink_bg"
+            android:backgroundTint="@color/eink_fg"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnWeeklyReview"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:text="Review"
+            android:textSize="12sp"
+            android:textColor="@color/eink_fg"
+            android:backgroundTint="@color/eink_highlight"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnAllTemplates"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:text="All Templates"
+            android:textSize="11sp"
+            android:textColor="@color/eink_fg"
+            android:backgroundTint="@color/eink_highlight" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/eink_divider" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Frog section -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@color/eink_highlight"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="EAT THAT FROG"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/eink_fg"
+                    android:letterSpacing="0.1" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Do your hardest task FIRST."
+                    android:textSize="11sp"
+                    android:textColor="@color/eink_secondary"
+                    android:layout_marginBottom="6dp" />
+
+                <TextView
+                    android:id="@+id/frogText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="No frog set. Mark a task with [!] or create a Daily Plan."
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/eink_fg" />
+            </LinearLayout>
+
+            <!-- ABCDE Board -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ABCDE PRIORITY BOARD"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/eink_fg"
+                android:letterSpacing="0.1"
+                android:layout_marginBottom="8dp" />
+
+            <!-- A tasks -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A — Must Do (serious consequences)"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/eink_fg"
+                    android:paddingBottom="4dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="2dp"
+                    android:background="@color/eink_fg" />
+
+                <LinearLayout
+                    android:id="@+id/tasksA"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- B tasks -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="B — Should Do (mild consequences)"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/eink_fg"
+                    android:paddingBottom="4dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/eink_fg" />
+
+                <LinearLayout
+                    android:id="@+id/tasksB"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- C tasks -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="C — Nice to Do (no consequences)"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/eink_secondary"
+                    android:paddingBottom="4dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/eink_divider" />
+
+                <LinearLayout
+                    android:id="@+id/tasksC"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- D tasks -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="D — Delegate"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/eink_secondary"
+                    android:paddingBottom="4dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/eink_divider" />
+
+                <LinearLayout
+                    android:id="@+id/tasksD"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- E tasks -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="E — Eliminate"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/eink_secondary"
+                    android:paddingBottom="4dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/eink_divider" />
+
+                <LinearLayout
+                    android:id="@+id/tasksE"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="4dp" />
+            </LinearLayout>
+
+            <!-- Stats -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="@color/eink_fg"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/statsText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                android:textColor="@color/eink_secondary" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

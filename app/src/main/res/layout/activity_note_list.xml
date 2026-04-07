@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/eink_bg">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="10dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="InkNote"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/eink_fg" />
+
+        <Button
+            android:id="@+id/btnNew"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="+ New"
+            android:textSize="13sp"
+            android:textColor="@color/eink_bg"
+            android:backgroundTint="@color/eink_fg"
+            android:minWidth="70dp" />
+    </LinearLayout>
+
+    <!-- Nav bar row 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        android:paddingBottom="3dp">
+
+        <Button
+            android:id="@+id/btnDaily"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_weight="1"
+            android:text="Daily"
+            android:textSize="12sp"
+            android:textColor="@color/eink_fg"
+            android:backgroundTint="@color/eink_highlight"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnPlanner"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_weight="1"
+            android:text="Planner"
+            android:textSize="12sp"
+            android:textColor="@color/eink_bg"
+            android:backgroundTint="@color/eink_fg"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnTags"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_weight="1"
+            android:text="Tags"
+            android:textSize="12sp"
+            android:textColor="@color/eink_fg"
+            android:backgroundTint="@color/eink_highlight"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnChat"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_weight="1"
+            android:text="AI Chat"
+            android:textSize="12sp"
+            android:textColor="@color/eink_fg"
+            android:backgroundTint="@color/eink_highlight"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btnSettings"
+            android:layout_width="0dp"
+            android:layout_height="34dp"
+            android:layout_weight="1"
+            android:text="Settings"
+            android:textSize="12sp"
+            android:textColor="@color/eink_fg"
+            android:backgroundTint="@color/eink_highlight" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/eink_fg" />
+
+    <!-- Search -->
+    <EditText
+        android:id="@+id/searchBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search notes..."
+        android:textSize="15sp"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="10dp"
+        android:background="@color/eink_bg"
+        android:textColor="@color/eink_fg"
+        android:textColorHint="@color/eink_secondary"
+        android:inputType="text"
+        android:imeOptions="actionSearch"
+        android:singleLine="true" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/eink_divider" />
+
+    <!-- Empty state -->
+    <TextView
+        android:id="@+id/emptyText"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="No notes yet.\nTap + New to create one."
+        android:textSize="16sp"
+        android:textColor="@color/eink_secondary"
+        android:visibility="gone" />
+
+    <!-- Note list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/noteList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingVertical="4dp" />
+
+</LinearLayout>

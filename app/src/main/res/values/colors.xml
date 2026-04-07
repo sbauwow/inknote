@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="eink_bg">#FFFFFFFF</color>
+    <color name="eink_fg">#FF000000</color>
+    <color name="eink_secondary">#FF555555</color>
+    <color name="eink_divider">#FFCCCCCC</color>
+    <color name="eink_highlight">#FFE0E0E0</color>
+</resources>
